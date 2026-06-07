@@ -40,7 +40,7 @@ if ! flock -n 200; then
     exit 0
 fi
 
-log "ssh-session-keeper started (PID $$)"
+log "systemd-user-session-keeper started (PID $$)"
 
 delay=$INITIAL_DELAY
 
